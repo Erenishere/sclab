@@ -1,0 +1,19 @@
+{
+  "ServerSettings": {
+    "Host": "127.0.0.1",
+    "Port": 5000,
+    "MaxConnections": 100,
+    "Timeout": 30000
+  },
+  "CoffeeMenu": {
+    "EnableDynamicPricing": false,
+    "CurrencySymbol": "$",
+    "DefaultTax": 0.0
+  },
+  "ChatBot": {
+    "EnableLogging": true,
+    "LogFilePath": "logs/chatbot.log",
+    "ResponseTimeout": 5000,
+    "MaxOrderItems": 50
+  }
+}

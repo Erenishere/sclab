@@ -1,0 +1,11 @@
+C:\Users\DC\Desktop\ccn\CoffeeShopSolution\CoffeeShopCommon\bin\Debug\net9.0\CoffeeShopCommon.deps.json
+C:\Users\DC\Desktop\ccn\CoffeeShopSolution\CoffeeShopCommon\bin\Debug\net9.0\CoffeeShopCommon.dll
+C:\Users\DC\Desktop\ccn\CoffeeShopSolution\CoffeeShopCommon\bin\Debug\net9.0\CoffeeShopCommon.pdb
+C:\Users\DC\Desktop\ccn\CoffeeShopSolution\CoffeeShopCommon\obj\Debug\net9.0\CoffeeShopCommon.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DC\Desktop\ccn\CoffeeShopSolution\CoffeeShopCommon\obj\Debug\net9.0\CoffeeShopCommon.AssemblyInfoInputs.cache
+C:\Users\DC\Desktop\ccn\CoffeeShopSolution\CoffeeShopCommon\obj\Debug\net9.0\CoffeeShopCommon.AssemblyInfo.cs
+C:\Users\DC\Desktop\ccn\CoffeeShopSolution\CoffeeShopCommon\obj\Debug\net9.0\CoffeeShopCommon.csproj.CoreCompileInputs.cache
+C:\Users\DC\Desktop\ccn\CoffeeShopSolution\CoffeeShopCommon\obj\Debug\net9.0\CoffeeShopCommon.dll
+C:\Users\DC\Desktop\ccn\CoffeeShopSolution\CoffeeShopCommon\obj\Debug\net9.0\refint\CoffeeShopCommon.dll
+C:\Users\DC\Desktop\ccn\CoffeeShopSolution\CoffeeShopCommon\obj\Debug\net9.0\CoffeeShopCommon.pdb
+C:\Users\DC\Desktop\ccn\CoffeeShopSolution\CoffeeShopCommon\obj\Debug\net9.0\ref\CoffeeShopCommon.dll
